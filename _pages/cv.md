@@ -318,7 +318,7 @@ author_profile: true
         </tr>
       </thead>
       <tbody>
-        {% for item in site.data.portfolio.technical_activities %}
+        {% for item in site.data.portfolio.reviewer_activities %}
         <tr>
           <td style="text-align: center;">{{ forloop.index }}</td>
           <td><b>{{ item.journal }}</b></td>
