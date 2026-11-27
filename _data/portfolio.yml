@@ -534,6 +534,12 @@ organizations:
     level: "National"
     period: "2024–Present"
 
+technical_activities:
+  - journal: "Informatics and Health (Scopus Indexed, Q1)"
+    active_year: "2026–now"
+    publisher: "KeAi Publishing / Elsevier"
+    position: "Reviewer"
+    
 community_services:
   - year: 2025
     title: "Implementation of Web-Based School Quality Assurance Information System for Vocational High Schools (SMK)"
