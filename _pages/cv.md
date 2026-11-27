@@ -91,6 +91,7 @@ author_profile: true
     <label><input type="checkbox" id="chk-talks" checked onchange="toggleSection('sec-talks')"> Invited Talks & Visiting</label>
     <label><input type="checkbox" id="chk-certs" checked onchange="toggleSection('sec-certifications')"> Certifications</label>
     <label><input type="checkbox" id="chk-orgs" checked onchange="toggleSection('sec-affiliations')"> Professional Affiliations</label>
+    <label><input type="checkbox" id="chk-reviewer" checked onchange="toggleSection('sec-reviewer')"> Journal Reviewer</label>
     <label><input type="checkbox" id="chk-services" checked onchange="toggleSection('sec-community')"> Community Services</label>
   </div>
 
@@ -303,6 +304,33 @@ author_profile: true
     </table>
   </div>
 
+  <!-- Section: Journal Reviewer & Editorial Board -->
+  <div id="sec-reviewer" class="cv-section">
+    <h3 style="margin-top: 20px;">SCIENTIFIC JOURNAL REVIEWER</h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 6%; text-align: center;">No</th>
+          <th>Journal</th>
+          <th style="width: 15%; text-align: center;">Active Year</th>
+          <th style="width: 25%;">Publisher</th>
+          <th style="width: 20%;">Appointed Position</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for item in site.data.portfolio.technical_activities %}
+        <tr>
+          <td style="text-align: center;">{{ forloop.index }}</td>
+          <td><b>{{ item.journal }}</b></td>
+          <td style="text-align: center;">{{ item.active_year }}</td>
+          <td>{{ item.publisher }}</td>
+          <td><i>{{ item.position }}</i></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  
   <!-- Section: Community Services -->
   <div id="sec-community" class="cv-section">
     <h3 style="margin-top: 20px;">COMMUNITY SERVICES</h3>
