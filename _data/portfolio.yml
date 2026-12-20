@@ -258,6 +258,7 @@ publications:
     venue: "International Conference on Informatics and Computing (ICIC)"
     type: "Conference Paper"
     pages: "1-6"
+    url: "https://doi.org/10.1109/ICIC71916.2026.11798904"
     corresponding_author: "Al Ghifari, N. T."
   - year: 2026
     title: "Comparative Analysis of Apache Spark-Based Machine Learning Models and Traditional Approaches to Classification of Obesity Rates"
