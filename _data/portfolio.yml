@@ -78,8 +78,8 @@ publications:
     title: "Improving Fake News Detection Interpretability: From Subword Attention to Word Explanations"
     authors: "Al Ghifari, N. T., Al-Rasyid, A. H., Andriansyah, Y. D."
     venue: "International Journal of Artificial Intelligence"
-    type: "Manuscript Under Review"
-    notes: "CiteScore: 2.9"
+    type: "Accepted"
+    notes: "CiteScore: 2.9, SJR: 0.25"
     corresponding_author: "Al Ghifari, N. T."
   - year: 2026
     title: "Uncovering Structural Daily Load Profiles in Household Energy Consumption using Graph-Based Community Detection"
@@ -210,6 +210,13 @@ publications:
 # ==============================
 # CONFERENCE PAPERS 2026
 # ============================== 	 
+  - year: 2026
+    title: "Investigating Label Leakage in Rule-Based Overtraining Risk Classification Using Machine Learning on Synthetic Wearable Data"
+    authors: "Syahrar, I. Y., Al Ghifari, N. T., Rayyan, S. R."
+    venue: "2026 3rd Beyond Technology Summit on Informatics International Conference (BTS-I2C)"
+    type: "Conference Paper"
+    pages: "1-6"
+    corresponding_author: "Al Ghifari, N. T."
   - year: 2026
     title: "Ingredient Compatibility Analysis for Skin Type Classification: A Multi-Label Machine Learning Approach"
     authors: "Kirana, M. A., Al Ghifari, N. T."
